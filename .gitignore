@@ -1,0 +1,50 @@
+# Gradle
+.gradle/
+/build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/misc.xml
+.idea/compiler.xml
+.idea/gradle.xml
+.idea/modules/
+.idea/sonarlint/
+
+# VS Code
+.vscode/
+!.vscode/tasks.json
+
+# Local configuration
+local.properties
+app/google-services.json
+
+# Log files
+*.log
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+
+# Kotlin
+*.kotlin_module
+
+# Gradle cache
+.gradle
+
+# Misc
+.DS_Store
+Thumbs.db
